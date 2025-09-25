@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>الرئيسية</title>
+  <!-- <meta name="description" content="مكتبة الأفق — موقع تفاعلي تعليمي." /> -->
+  <link rel="stylesheet" href="css/library-style.css" />
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="topbar container">
+      <div class="brand">
+        <span class="logo" aria-hidden="true"></span>
+        <h1>مكتبة الأفق</h1>
+      </div>
+      <!-- <div class="banner-tools">
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="تبديل السمة لون">🎨 سمة</button>
+        <span class="badge">📚 معرفة</span>
+        <span class="badge">🎯 تفاعل</span>
+        <span class="badge">⚡ أداء</span>
+      </div> -->
+    </div>
+  </header>
+  <nav>
+    <div class="nav-inner container">
+      <button class="burger" aria-label="فتح/إغلاق القائمة" onclick="toggleMenu()">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="books.html">الكتب</a>
+        <a href="about.html">حول</a>
+        <a href="services.html">الخدمات</a>
+        <a href="gallery.html">المعرض</a>
+        <a href="contact.html">تواصل</a>
+        <a href="login.html">تسجيل الدخول</a>
+        <a href="signup.html">إنشاء حساب</a>
+        <a href="dashboard.html">لوحة المستخدم</a>
+      </div>
+    </div>
+  </nav>
+  <main class="container">
+
+<section class="hero card reveal">
+  <h2>مرحبًا بكم في مكتبة الأفق</h2>
+  <p>هنا تجد المعرفة، الثقافة، والمتعة. استكشف آلاف الكتب الرقمية والورقية.</p>
+  <div class="form-actions">
+    <a class="btn" href="books.html">تصفح الكتب</a>
+    <button onclick="toggleLike()" class="btn" id="like-btn" aria-pressed="false">أُعجبني</button>
+  </div>
+  <div class="alert hidden" id="like-msg" role="status" aria-live="polite">شكرًا! تم تسجيل إعجابك.</div>
+</section>
+
+<section class="grid grid-3">
+  <article class="card reveal">
+    <h3>اقتباس اليوم</h3>
+    <blockquote id="quote-box">القراءة حياةٌ أخرى نعيشها.</blockquote>
+    <button class="btn" onclick="shuffleQuote()">تغيير الاقتباس</button>
+  </article>
+  <article class="card reveal">
+    <h3>صورة ترحيبية</h3>
+    <figure>
+      <img src="../images/library1.jpg" alt="مشهد داخلي لمكتبة عصرية">
+      <figcaption>بيئة مريحة للقراءة والتعلّم.</figcaption>
+    </figure>
+  </article>
+  <article class="card reveal">
+    <h3>معلومة</h3>
+    <p>يمكنك تفعيل الوضع الداكن من زر 🎨 بالأعلى.</p>
+  </article>
+</section>
+
+  </main>
+  <footer>
+    <div class="container footer-actions">
+      <button class="btn" onclick="scrollToTop()">↑ للأعلى</button>
+      <a class="btn" href="mailto:info@library.com">📧 راسلنا</a>
+      <a class="btn" href="tel:+123456789">📞 اتصال</a>
+    </div>
+    <p style="margin:10px 0 0">&copy; 2025 مكتبة الأفق — جميع الحقوق محفوظة</p>
+  </footer>
+</body>
+</html>
